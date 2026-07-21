@@ -97,5 +97,6 @@
     // Incremental search equivalent
     /*"highlight_matches": true,*/
     /*"smart_case": true*/
-
+    
+    "lsp_format_on_save": true
 }
