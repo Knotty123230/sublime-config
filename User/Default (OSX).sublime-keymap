@@ -569,5 +569,11 @@
             ["show_overlay", {"overlay": "goto", "show_files": true}]
         ],
         "context": [{"key": "setting.command_mode"}]
+    },
+
+    // ===== CODE ACTIONS (IntelliJ Alt+Enter) =====
+    {
+        "keys": ["alt+enter"],
+        "command": "lsp_code_actions"
     }
 ]
