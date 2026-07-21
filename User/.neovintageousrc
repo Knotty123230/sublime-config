@@ -1,0 +1,121 @@
+" NeoVintageous configuration file matching your nvim setup
+" Map jj to escape in insert mode (like your nvim config)
+imap jj <Esc>
+
+" Set leader key to space (like your nvim)
+let mapleader = " "
+
+" Use system clipboard (like unnamedplus)
+set clipboard=unnamedplus
+
+" Search settings (like your nvim)
+set ignorecase
+set smartcase  
+set hlsearch
+set incsearch
+
+" Scroll settings (like your scrolloff=8)
+set scrolloff=8
+
+" Key mappings from your nvim config
+" Save file
+nnoremap <leader>w :w<CR>
+
+" Navigate splits like tmux (your Ctrl+h/j/k/l mappings)
+nnoremap <C-h> <C-w>h
+nnoremap <C-j> <C-w>j  
+nnoremap <C-k> <C-w>k
+nnoremap <C-l> <C-w>l
+
+" Comment toggle (like your <leader>/ mapping)
+nnoremap <leader>/ :toggle_comment<CR>
+vnoremap <leader>/ :toggle_comment<CR>
+
+" Move lines in visual mode (like your J/K mappings)
+vnoremap J :m '>+1<CR>gv=gv
+vnoremap K :m '<-2<CR>gv=gv
+
+" Join lines (like your J mapping)
+
+
+
+nnoremap J mzJ`z
+
+" Center screen when moving (like your mappings)
+nnoremap <C-d> <C-d>zz
+nnoremap <C-u> <C-u>zz
+nnoremap n nzzzv
+nnoremap N Nzzzv
+
+" Paste without replacing clipboard (like your <leader>p mapping)
+xnoremap <leader>p "_dP
+
+" Delete to void register (like your <leader>d mapping)  
+nnoremap <leader>d "_d
+vnoremap <leader>d "_d
+
+" Disable Q (Ex mode) like your config
+nnoremap Q <nop>
+
+
+
+" Format (like your <leader>F mapping)
+nnoremap <leader>F :reindent<CR>
+
+" Back navigation (like your <leader>o mapping) - jump to previous cursor position
+nnoremap <leader>o <C-o>
+
+
+" Replace word under cursor (like your <leader>s mapping)
+nnoremap <leader>s :s/\<<C-r><C-w>\>//gI<Left><Left><Left>
+" Yank to system clipboard (like your <leader>y mappings)
+nnoremap <leader>y "+y
+vnoremap <leader>y "+y
+
+
+" NeoVintageous automatically reloads configuration when files are saved
+
+" Rust-specific mappings (like your nvim config)
+" --- IntelliJ-like LSP Navigation ---
+" Go to definition (like IntelliJ Ctrl+B / Cmd+Click)
+nnoremap gd :lsp_symbol_definition<CR>
+nnoremap <leader>gd :lsp_symbol_definition<CR>
+
+" Find Usages / References (like IntelliJ Alt+F7 / Show Usages)
+nnoremap gr :lsp_symbol_references<CR>
+nnoremap <leader>gr :lsp_symbol_references<CR>
+nnoremap <leader>fu :lsp_symbol_references<CR>
+
+" Jump to implementation (like IntelliJ Ctrl+Alt+B)
+nnoremap gi :lsp_symbol_implementation<CR>
+nnoremap <leader>ji :lsp_symbol_implementation<CR>
+
+" Jump to test
+nnoremap <leader>jt :lsp_jump_to_test<CR>
+
+" Jump back to previous cursor location (like IntelliJ Ctrl+Alt+Left / Cmd+[)
+nnoremap <leader>o <C-o>
+
+" Hover info (matches your <leader>h mapping) - use show_scope_name as fallback
+nnoremap <leader>h K
+
+" File tree navigation (like NERDTree)
+" Toggle file tree
+nnoremap <leader>e :toggle_side_bar<CR>
+
+" Find current file in tree (like :NERDTreeFind)
+nnoremap <leader>pf :reveal_in_side_bar<CR>
+
+" Error navigation (like your nvim <leader>e mapping)
+" Next diagnostic/error
+nnoremap <leader>fe :lsp_next_diagnostic<CR>
+
+" Previous diagnostic/error  
+nnoremap <leader>fE :lsp_prev_diagnostic<CR>
+
+" Find/search commands
+" Find in project (like ripgrep)
+nnoremap <leader>fp :show_panel {"panel": "find_in_files"}<CR>
+
+" Global search
+nnoremap <leader>fg :show_panel {"panel": "find_in_files"}<CR>

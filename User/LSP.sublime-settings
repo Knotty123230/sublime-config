@@ -1,0 +1,51 @@
+{
+    "clients": {
+        "rust-analyzer": {
+            "enabled": true,
+            "command": ["rust-analyzer"],
+            "selector": "source.rust",
+            "settings": {
+                "rust-analyzer": {
+                    "cargo": {
+                        "buildScripts": {
+                            "enable": false
+                        },
+                        "loadOutDirsFromCheck": true
+                    },
+                    "procMacro": {
+                        "enable": true
+                    },
+                    "completion": {
+                        "autoimport": {
+                            "enable": true
+                        }
+                    },
+                    "checkOnSave": {
+                        "command": "clippy"
+                    },
+                    "diagnostics": {
+                        "disabled": ["unresolved-proc-macro"]
+                    },
+                    "imports": {
+                        "granularity": {
+                            "group": "module"
+                        }
+                    }
+                }
+            },
+            "initializationOptions": {
+                "cargo": {
+                    "buildScripts": {
+                        "enable": false
+                    }
+                },
+                "procMacro": {
+                    "enable": true
+                }
+            }
+        }
+    },
+    "log_debug": false,
+    "log_server": ["panel"],
+    "show_diagnostics_count_in_view_status": true
+}

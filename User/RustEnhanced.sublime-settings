@@ -1,0 +1,14 @@
+{
+    // Enable Go to Definition for Rust
+    "goto_definition_enabled": true,
+    "goto_rust_source_definition": true,
+    
+    // Enable better indexing
+    "index_rust_project": true,
+    
+    // Enable racer if available
+    "racer_enabled": false,
+    
+    // Use built-in goto for better performance
+    "use_built_in_goto": true
+}

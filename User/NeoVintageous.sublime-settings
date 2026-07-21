@@ -1,0 +1,7 @@
+{
+    "use_ctrl_keys": true,
+    "use_super_keys": false,
+    "use_sys_clipboard": true,
+    "show_mode_in_status_bar": true,
+    "clear_auto_indent_on_esc": true
+}

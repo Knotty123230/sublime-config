@@ -1,0 +1,101 @@
+{
+    // Увімкнути NeoVintageous (Vim емуляція)
+    "ignored_packages": ["Vintage", "Vintageous",
+    ],
+    // NeoVintageous налаштування замість vintage
+    "neovintageous_start_in_command_mode": true,
+    
+    // Номери рядків
+    "line_numbers": true,
+    "relative_line_numbers": true,
+    
+    // Пошук і підсвічування (покращено)
+    "find_selected_text": true,
+    "highlight_matches": true,
+    "find_highlight": true,
+    "smart_case": true,
+    "use_tab_stops": false,
+    "find_in_files_expanded_results": true,
+    "find_in_files_close_on_find": false,
+    "vintageous_i_escape_jj": true,
+    "vintageous_i_escape_jk": true,
+    "vintageous_use_ctrl_keys": true,
+    "vintageous_use_super_keys": false,
+    
+    // Відступи і табуляція
+    "tab_size": 4,
+    "translate_tabs_to_spaces": true,
+    "detect_indentation": true,
+    
+    // Прокручування (matching your scrolloff=8)
+    "scroll_past_end": true,
+    "scroll_context_lines": 8,
+    
+    // Лінійки (matching your 80 column from nvim)
+    "rulers": [80],
+    "wrap_width": 80,
+    
+    // Візуальні налаштування
+    "highlight_line": true,
+    "caret_style": "phase",
+    "show_minimap": false,
+    "fold_buttons": true,
+    
+    // Автозбереження
+    "save_on_focus_lost": true,
+    "remember_open_files": true,
+    "hot_exit": true,
+    
+    // Файлове дерево (Side Bar завжди показувати)
+    "show_panel_on_build": true,
+    "show_full_path": true,
+    "show_sidebar": true,
+    "sidebar_default": true,
+    
+    // Звуки
+    "ui_sound_enabled": false,
+    
+    // Розширені можливості
+    "auto_match_enabled": true,
+    "match_brackets": true,
+    "match_brackets_content": true,
+    "match_brackets_square": true,
+    "match_brackets_braces": true,
+    "match_brackets_angle": true,
+    "match_tags": true,
+
+    // Clipboard
+    "copy_with_empty_selection": true,
+    
+    // Інше
+    "atomic_save": false,
+    "ensure_newline_at_eof_on_save": true,
+    "trim_trailing_white_space_on_save": true,
+    "default_encoding": "UTF-8",
+    "neovintageous_build_version": 13200,
+
+    // Additional Vim-like settings to match nvim config
+    
+    // Search improvements
+    /*"find_selected_text": true,*/
+    "highlight_matches_on_select": true,
+    
+    // Undo settings (like nvim undofile)
+    "index_files": true,
+    "index_workers": 0,
+    
+    // Better word boundaries (like iskeyword append)
+    "word_separators": "./\\()\"'-:,.;<>~!@#$%^&*|+=[]{}`~?",
+    
+    // Fast cursor hold equivalent
+    "auto_complete_delay": 50,
+    
+    // No swap files equivalent
+    /*"atomic_save": false,*/
+    "create_window_at_startup": false,
+    
+    // Incremental search equivalent
+    /*"highlight_matches": true,*/
+    /*"smart_case": true*/
+
+}

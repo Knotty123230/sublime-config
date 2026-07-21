@@ -1,0 +1,573 @@
+
+[
+    // ===== БАЗОВІ НАЛАШТУВАННЯ =====
+    // jj для NeoVintageous
+    {
+        "keys": ["j", "j"],
+        "command": "nv_vi_i_escape",
+        "context": [
+            {"key": "vi_insert_mode"}
+        ]
+    },
+    
+    // Y копіює до кінця рядка
+    {
+        "keys": ["shift+y"],
+        "command": "expand_selection_to_line",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // Очищення підсвічування пошуку
+    {
+        "keys": ["escape"],
+        "command": "hide_panel",
+        "context": [{"key": "panel_visible", "operand": true}]
+    },
+    
+    // ===== LEADER KEY MAPPINGS (SPACE) =====
+    // Save All
+    {
+        "keys": [" ", "w"],
+        "command": "save_all",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // Toggle файлове дерево (Side Bar) - як NERDTree
+    {
+        "keys": [" ", "e"],
+        "command": "toggle_side_bar",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    // Alternative toggle for file tree
+    {
+        "keys": [" ", "x"],
+        "command": "toggle_side_bar", 
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== НАВІГАЦІЯ ВІКНАМИ =====
+    {
+        "keys": ["ctrl+h"],
+        "command": "focus_neighboring_group",
+        "args": {"direction": "left"}
+    },
+    {
+        "keys": ["ctrl+j"],
+        "command": "focus_neighboring_group",
+        "args": {"direction": "down"}
+    },
+    {
+        "keys": ["ctrl+k"],
+        "command": "focus_neighboring_group",
+        "args": {"direction": "up"}
+    },
+    {
+        "keys": ["ctrl+l"],
+        "command": "focus_neighboring_group",
+        "args": {"direction": "right"}
+    },
+    
+    // ===== FORMAT CODE =====
+    {
+        "keys": [" ", "shift+f"],
+        "command": "reindent",
+        "args": {"single_line": false},
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== CLIPBOARD =====
+    // Копіювання в системний буфер
+    {
+        "keys": [" ", "y"],
+        "command": "copy",
+        "context": [
+            {"key": "setting.command_mode"},
+            {"key": "selection_empty", "operand": false}
+        ]
+    },
+    
+    // Видалення в системний буфер
+    {
+        "keys": [" ", "d"],
+        "command": "cut",
+        "context": [
+            {"key": "setting.command_mode"},
+            {"key": "selection_empty", "operand": false}
+        ]
+    },
+    
+    // Вставка з системного буфера
+    {
+        "keys": [" ", "shift+p"],
+        "command": "paste",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // Special paste (не втрачає попередній буфер)
+    {
+        "keys": [" ", "p"],
+        "command": "paste_and_indent",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== ПОДІЛ ВІКОН =====
+    // Вертикальний поділ
+    {
+        "keys": [" ", "\\"],
+        "command": "create_pane_with_file",
+        "args": {"direction": "right"},
+        "context": [{"key": "setting.command_mode"}]
+    },
+    {
+        "keys": [" ", "v"],
+        "command": "create_pane_with_file", 
+        "args": {"direction": "right"},
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // Горизонтальний поділ
+    {
+        "keys": [" ", "-"],
+        "command": "create_pane_with_file",
+        "args": {"direction": "down"},
+        "context": [{"key": "setting.command_mode"}]
+    },
+    {
+        "keys": [" ", "h"],
+        "command": "create_pane_with_file",
+        "args": {"direction": "down"},
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== НАВІГАЦІЯ НАЗАД/ВПЕРЕД =====
+    {
+        "keys": [" ", "o"],
+        "command": "jump_back",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    {
+        "keys": [" ", "i"],
+        "command": "jump_forward",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== ПОШУК ФАЙЛІВ =====
+    // Recent files
+    {
+        "keys": [" ", "f", "b"],
+        "command": "show_overlay",
+        "args": {"overlay": "goto", "show_files": true},
+        "context": [{"key": "setting.command_mode"}]
+    },
+    {
+        "keys": [" ", " ", "b"],
+        "command": "show_overlay",
+        "args": {"overlay": "goto", "show_files": true},
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // Goto file
+    {
+        "keys": [" ", "f", "f"],
+        "command": "show_overlay",
+        "args": {"overlay": "goto", "show_files": true},
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // Search everywhere
+    {
+        "keys": [" ", "f", "g"],
+        "command": "show_overlay",
+        "args": {"overlay": "goto", "text": "#"},
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== MINIMAP =====
+    {
+        "keys": [" ", "m"],
+        "command": "toggle_minimap",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== DISTRACTION FREE =====
+    {
+        "keys": [" ", "d", "f"],
+        "command": "toggle_distraction_free",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== RENAME =====
+    {
+        "keys": [" ", "r"],
+        "command": "goto_definition",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== JUMP TO =====
+    // Jump to declaration
+    {
+        "keys": [" ", "j", "d"],
+        "command": "goto_definition",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // Jump to implementation (аналог goto_definition)
+    {
+        "keys": [" ", "j", "i"],
+        "command": "goto_definition",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== ERRORS/DIAGNOSTICS =====
+    // Next error - LSP diagnostics
+    {
+        "keys": [" ", "f", "e"],
+        "command": "lsp_next_diagnostic",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    // Previous error - LSP diagnostics
+    {
+        "keys": [" ", "f", "shift+e"],
+        "command": "lsp_prev_diagnostic", 
+        "context": [{"key": "setting.command_mode"}]
+    },
+    // Next error - fallback to build results
+    {
+        "keys": [" ", "e"],
+        "command": "next_result",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    // Previous error - fallback
+    {
+        "keys": [" ", "shift+e"],
+        "command": "prev_result",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== SEARCH (k for search) =====
+    {
+        "keys": [" ", "k"],
+        "command": "show_panel",
+        "args": {"panel": "find", "reverse": false},
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== PROJECT =====
+    // Refresh project (focus on project view)
+    {
+        "keys": [" ", "p", "r"],
+        "command": "refresh_folder_list",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // Показати поточний файл в sidebar (як :NERDTreeFind)
+    {
+        "keys": [" ", "p", "s"],
+        "command": "reveal_in_side_bar",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    // Focus на sidebar
+    {
+        "keys": [" ", "p", "f"],
+        "command": "focus_side_bar",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // Reload Vim config (reload settings)
+    {
+        "keys": [" ", "p", "v"],
+        "command": "reload_settings",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // Activate project tool window
+    {
+        "keys": [" ", "p", "w"],
+        "command": "toggle_side_bar",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== HELP =====
+    {
+        "keys": [" ", "h"],
+        "command": "show_scope_name",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    {
+        "keys": ["g", "h"],
+        "command": "show_scope_name",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== ACTIONS =====
+    {
+        "keys": [" ", "a"],
+        "command": "show_overlay",
+        "args": {"overlay": "command_palette"},
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== BUILD/RUN/DEBUG =====
+    // Run class
+    {
+        "keys": [" ", "d", "f"],
+        "command": "build",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // Run
+    {
+        "keys": [" ", "d", "r"],
+        "command": "build",
+        "args": {"variant": "Run"},
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // Build (toggle breakpoint емуляція)
+    {
+        "keys": [" ", "b"],
+        "command": "toggle_bookmark",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== FIND/SEARCH =====
+    // Find in project (ripgrep-like search)
+    {
+        "keys": [" ", "f", "p"],
+        "command": "show_panel",
+        "args": {"panel": "find_in_files"},
+        "context": [{"key": "setting.command_mode"}]
+    },
+    // Global search (better than find_in_files)
+    {
+        "keys": [" ", "f", "g"],
+        "command": "show_panel", 
+        "args": {"panel": "find_in_files", "reverse": false},
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // Find class
+    {
+        "keys": [" ", "f", "c"],
+        "command": "show_overlay",
+        "args": {"overlay": "goto", "text": "#"},
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // Find
+    {
+        "keys": [" ", "/"],
+        "command": "show_panel",
+        "args": {"panel": "find", "reverse": false},
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== NAVIGATION METHODS =====
+    {
+        "keys": ["[", "["],
+        "command": "move",
+        "args": {"by": "stops", "forward": false, "word_begin": true},
+        "context": [{"key": "setting.command_mode"}]
+    },
+    {
+        "keys": ["]", "]"],
+        "command": "move",
+        "args": {"by": "stops", "forward": true, "word_begin": true},
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== CALL HIERARCHY =====
+    {
+        "keys": [" ", "c"],
+        "command": "goto_definition",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== HIDE ACTIVE WINDOW =====
+    {
+        "keys": [" ", "enter"],
+        "command": "hide_panel",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== PARAMETER INFO =====
+    {
+        "keys": ["ctrl+i"],
+        "command": "show_scope_name"
+    },
+
+    // ===== GO TO DEFINITION =====
+    {
+        "keys": ["g", "d"],
+        "command": "lsp_symbol_definition",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    {
+        "keys": [" ", "g", "d"],
+        "command": "lsp_symbol_definition",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== FIND REFERENCES / USAGES =====
+    {
+        "keys": ["g", "r"],
+        "command": "lsp_symbol_references",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    {
+        "keys": [" ", "g", "r"],
+        "command": "lsp_symbol_references",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    {
+        "keys": [" ", "f", "u"],
+        "command": "lsp_symbol_references",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    {
+        "keys": [" ", "f", "r"],
+        "command": "lsp_symbol_references",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
+    // ===== GO TO IMPLEMENTATION =====
+    {
+        "keys": ["g", "i"],
+        "command": "lsp_symbol_implementation",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    {
+        "keys": [" ", "j", "i"],
+        "command": "lsp_symbol_implementation",
+        "context": [{"key": "setting.command_mode"}]
+    },
+
+    // ===== JUMP TO TEST =====
+    {
+        "keys": [" ", "j", "t"],
+        "command": "lsp_jdtls_test_nearest_method",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    {
+        "keys": [" ", "j", "T"],
+        "command": "lsp_jdtls_test_class",
+        "context": [{"key": "setting.command_mode"}]
+    },
+
+    // ===== HOVER/INFO =====
+    {
+        "keys": [" ", "h"],
+        "command": "lsp_hover",
+        "context": [{"key": "setting.command_mode"}]
+    },
+
+    // Simple F12 for go to definition (universal)
+    {
+        "keys": ["f12"],
+        "command": "goto_definition"
+    },
+    
+    // Right click menu option
+    {
+        "keys": ["ctrl+shift+g"],
+        "command": "goto_definition",
+        "context": [{"key": "setting.command_mode"}]
+    },
+
+    // ===== CUSTOM NVIM MAPPINGS =====
+    // Move lines up/down in visual mode (like J/K in visual)
+    {
+        "keys": ["shift+j"],
+        "command": "swap_line_down",
+        "context": [
+            {"key": "selection_empty", "operand": false},
+            {"key": "setting.command_mode"}
+        ]
+    },
+    {
+        "keys": ["shift+k"],
+        "command": "swap_line_up",
+        "context": [
+            {"key": "selection_empty", "operand": false},
+            {"key": "setting.command_mode"}
+        ]
+    },
+
+    // Center screen when moving up/down pages (C-d/C-u)
+    {
+        "keys": ["ctrl+d"],
+        "command": "move",
+        "args": {"by": "pages", "forward": true},
+        "context": [{"key": "setting.command_mode"}]
+    },
+    {
+        "keys": ["ctrl+u"],
+        "command": "move",
+        "args": {"by": "pages", "forward": false},
+        "context": [{"key": "setting.command_mode"}]
+    },
+
+    // Search and center (n/N)
+    {
+        "keys": ["n"],
+        "command": "find_next",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    {
+        "keys": ["shift+n"],
+        "command": "find_prev",
+        "context": [{"key": "setting.command_mode"}]
+    },
+
+    // Join lines (J)
+    {
+        "keys": ["shift+j"],
+        "command": "join_lines",
+        "context": [
+            {"key": "selection_empty", "operand": true},
+            {"key": "setting.command_mode"}
+        ]
+    },
+
+    // Disable Q (Ex mode)
+    {
+        "keys": ["shift+q"],
+        "command": "noop",
+        "context": [{"key": "setting.command_mode"}]
+    },
+
+    // Reload Vim config (reload settings)
+    {
+        "keys": [" ", "r", "l"],
+        "command": "reload_settings",
+        "context": [{"key": "setting.command_mode"}]
+    },
+
+    // Comment toggle
+    {
+        "keys": [" ", "/"],
+        "command": "toggle_comment",
+        "context": [{"key": "setting.command_mode"}]
+    },
+
+
+
+    // Replace word under cursor
+    {
+        "keys": [" ", "s"],
+        "command": "show_panel",
+        "args": {"panel": "replace", "reverse": false},
+        "context": [{"key": "setting.command_mode"}]
+    },
+
+    // Split with file search (like your | mapping)
+    {
+        "keys": [" ", "|"],
+        "command_chain": [
+            ["create_pane", {"direction": "right"}],
+            ["show_overlay", {"overlay": "goto", "show_files": true}]
+        ],
+        "context": [{"key": "setting.command_mode"}]
+    }
+]
