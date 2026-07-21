@@ -18,8 +18,7 @@ set incsearch
 set scrolloff=8
 
 " Key mappings from your nvim config
-" Save file
-nnoremap <leader>w :w<CR>
+" Save file is handled by Default (OSX).sublime-keymap to trigger format hooks
 
 " Navigate splits like tmux (your Ctrl+h/j/k/l mappings)
 nnoremap <C-h> <C-w>h
