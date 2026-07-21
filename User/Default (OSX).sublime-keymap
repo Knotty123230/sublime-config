@@ -19,7 +19,7 @@
     
     // Format Document
     {
-        "keys": [" ", "f", "m"],
+        "keys": [" ", "f"],
         "command": "lsp_format_document",
         "context": [{"key": "setting.command_mode"}]
     },
