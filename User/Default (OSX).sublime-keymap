@@ -17,6 +17,13 @@
         "context": [{"key": "setting.command_mode"}]
     },
     
+    // Format Document
+    {
+        "keys": [" ", "f"],
+        "command": "lsp_format_document",
+        "context": [{"key": "setting.command_mode"}]
+    },
+    
     // Очищення підсвічування пошуку
     {
         "keys": ["escape"],
@@ -25,10 +32,10 @@
     },
     
     // ===== LEADER KEY MAPPINGS (SPACE) =====
-    // Save All
+    // Save
     {
         "keys": [" ", "w"],
-        "command": "save_all",
+        "command": "save",
         "context": [{"key": "setting.command_mode"}]
     },
     
