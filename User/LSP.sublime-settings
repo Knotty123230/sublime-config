@@ -47,5 +47,6 @@
     },
     "log_debug": false,
     "log_server": ["panel"],
-    "show_diagnostics_count_in_view_status": true
+    "show_diagnostics_count_in_view_status": true,
+    "lsp_format_on_save": true
 }

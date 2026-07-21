@@ -14,5 +14,6 @@
     "java.autobuild.enabled": true,
     "java.completion.enabled": true,
     "java.completion.guessMethodArguments": true
-  }
+  },
+  "lsp_format_on_save": true
 }
